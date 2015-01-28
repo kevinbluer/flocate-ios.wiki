@@ -1,1 +1,5 @@
-Welcome to the flocate wiki!
+Pricing
+
+- Free
+- Pro (monthly, yearly)
+- Enterprise
